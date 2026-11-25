@@ -4,7 +4,6 @@ version      = "0.1.0"
 edition      = "2024"
 rust-version = "1.85"
 description  = "xxx"
-homepage     = "https://github.com/lxl66566/xxx"
 repository   = "https://github.com/lxl66566/xxx"
 license      = "MIT OR Apache-2.0"
 keywords     = ["xxx"]
@@ -12,6 +11,11 @@ categories   = ["xxx"]
 include      = ["/CHANGELOG.md", "/LICENSE-*", "/README.md", "/benches/**", "/src/**", "/tests/**"]
 
 [dependencies]
+
+[dev-dependencies.cargo-husky]
+version          = "1"
+default-features = false
+features         = ["precommit-hook", "run-cargo-fmt"]
 
 [lints.clippy]
 all                     = { level = "warn", priority = -1 }
